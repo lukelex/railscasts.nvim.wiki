@@ -29,3 +29,8 @@ match. Use `darker_background` for a darker solid Railscasts surface, or
 `transparent` with a terminal background you deliberately control; they are
 mutually exclusive. `dim_inactive` preserves focus by reducing the visual weight
 of inactive windows.
+
+## Diagnose the active theme
+
+Run `:checkhealth railscasts` after loading the colorscheme to validate Neovim
+capabilities, active options, and the ANSI terminal palette. See [Health Check](Health).

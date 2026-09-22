@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
+- [Health Check](Health)
 - [Integrations](Integrations)
 - [Language Support](Language-Support)
 - [Design Language](Design-Language)
