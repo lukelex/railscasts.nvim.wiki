@@ -110,3 +110,43 @@ and special characters are **Special**, quoted strings are **String**, and
 numeric values are **Number**. Invalid roff spacing and syntax use the existing
 error role. These choices clarify document structure without introducing colors
 beyond the Railscasts palette.
+
+## Neovim help files
+
+Help headlines and headers use **Title**, help tags are underlined links, and
+options use **Function**. Notes and warnings use the existing information and
+warning diagnostics; deprecated text remains muted. This prioritizes scanning
+commands and following help links in documentation-dense buffers.
+
+## Git configuration and rebase plans
+
+Git configuration sections use **Keyword**, setting names use **Function**, and
+comments, escapes, and invalid escapes follow their established comment,
+special, and error roles.
+
+Interactive rebase plans visualize the effect of each action: `pick` is an
+addition, `reword`/`squash`/`fixup` are changes, and `drop` is a deletion.
+Commit IDs and labels remain identifiers, while summaries are strings. This
+extends Railscasts' diff language to a Git workflow where the action itself is
+more important than the command spelling.
+
+## Diff and patch files
+
+Patch index metadata uses **PreProc**; old and new paths use **String**; and
+no-newline, binary, and comparison notices are muted comments. Added, changed,
+and deleted lines retain Railscasts' stable diff roles.
+
+## Terraform and HCL
+
+HCL block types use **Type**, attribute names and functions use **Function**,
+and braces remain delimiters. This follows the configuration-file convention
+used for TOML and YAML: named settings should be easy to scan, while values keep
+their normal literal roles.
+
+## ERB, Jinja, and Liquid templates
+
+ERB delimiters and Jinja/Liquid template delimiters use **PreProc**, clearly
+separating embedded logic from HTML. Template statements use **Keyword**;
+filters, blocks, and helpers use **Function**; variables and attributes use
+**Identifier**; and template comments remain muted. The treatment makes the
+language boundary visible without assigning templates a new palette.
