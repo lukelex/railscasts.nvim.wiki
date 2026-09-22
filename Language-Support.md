@@ -154,9 +154,10 @@ language boundary visible without assigning templates a new palette.
 ## Parser-backed workflow and template fixtures
 
 Railscasts verifies representative help, Git configuration, interactive rebase,
-diff, HCL, ERB, Jinja, and Liquid files with pinned Tree-sitter parsers. The
-runtime syntax mappings remain the visual contract; parser fixtures ensure these
-common file formats load correctly in the supported Neovim versions.
+diff, HCL, ERB, Jinja, Liquid, and embedded Vue/Svelte template files with
+pinned Tree-sitter parsers. The runtime syntax mappings remain the visual
+contract; parser fixtures ensure these common file formats load correctly in the
+supported Neovim versions.
 
 ## Elixir and Erlang
 
@@ -186,3 +187,12 @@ Kmonad syntax groups. Declarations and modifiers use **Keyword**, alias names
 and configuration options use **Function**, alias references use the purple
 **Label** role, device backends use **Type**, and strings, booleans, and comments
 retain their established Railscasts roles. No additional syntax plugin or theme configuration is needed.
+
+## Nix, Clojure, Kotlin, Swift, Zig, and Dart
+
+These languages use the standard Railscasts semantic grammar: declarations and
+control flow are **Keyword**, types are **Type**, callable definitions are
+**Function**, and annotations map to **PreProc**. Pinned parser fixtures cover
+Nix expressions, Clojure forms, Kotlin and Swift declarations, Zig functions,
+and Dart/Flutter-style classes so the theme's portable semantic links remain
+verified across supported Neovim versions.

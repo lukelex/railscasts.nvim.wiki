@@ -7,7 +7,8 @@ hierarchy as Neovim's core UI.
 
 Loading Railscasts assigns Neovim's `terminal_color_0` through
 `terminal_color_15` values. Embedded `:terminal` buffers therefore use the same
-ANSI language as the Kitty, WezTerm, and Alacritty profiles.
+ANSI language as the Kitty, WezTerm, Alacritty, Ghostty, Windows Terminal, and
+iTerm2 profiles.
 
 To use Kitty externally, download
 [`extras/kitty.conf`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/kitty.conf)
@@ -17,7 +18,7 @@ and include it from `kitty.conf`:
 include railscasts.conf
 ```
 
-For WezTerm, load [`extras/wezterm.lua`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/wezterm.lua) into `config.colors`. For Alacritty, import [`extras/alacritty.toml`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/alacritty.toml) from `alacritty.toml`. Both use the same ANSI mapping as Neovim and Kitty.
+For WezTerm, load [`extras/wezterm.lua`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/wezterm.lua) into `config.colors`. For Alacritty, import [`extras/alacritty.toml`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/alacritty.toml) from `alacritty.toml`. Ghostty users can include [`extras/ghostty.conf`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/ghostty.conf); Windows Terminal users can add [`extras/windows-terminal.json`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/windows-terminal.json) to `schemes`; and iTerm2 users can import [`extras/iterm2.itermcolors`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/iterm2.itermcolors) as a color preset. Every profile uses the same ANSI mapping as Neovim and Kitty.
 
 ## Lualine
 
