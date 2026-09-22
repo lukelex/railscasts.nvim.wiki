@@ -8,26 +8,10 @@ Prefer linking a new group to an established semantic, diagnostic, or diff role
 instead of assigning a new direct color. Add a focused assertion for new
 semantic categories and plugin integrations.
 
-## Verify changes
+## Development workflow
 
-Run the repository's complete Docker suite:
-
-```sh
-docker build --tag railscasts-ci .
-docker run --rm railscasts-ci
-```
-
-Update the visual snapshot only after reviewing an intentional visual change:
-
-```sh
-docker run --rm --env UPDATE_SNAPSHOTS=1 --volume "$PWD:/workspace" railscasts-ci
-```
-
-Regenerate the real Neovim/Kitty gallery with:
-
-```sh
-scripts/capture_gallery.sh
-```
+Follow the repository [development guide](Development) for the exact Docker
+commands, focused checks, snapshot updates, and gallery generation workflow.
 
 Keep this Wiki and the repository documentation aligned whenever user-facing
 behavior changes.

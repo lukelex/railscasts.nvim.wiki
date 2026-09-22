@@ -12,6 +12,7 @@ earthy comments, and expressive syntax accents.
 2. [Configure options](Configuration)
 3. [Set up integrations](Integrations)
 4. Learn the [design language](Design-Language) and [palette](Palette)
+5. See [development](Development) guidance for contributors
 
 Railscasts supports Neovim 0.9.5 and later. The original
 [TextMate theme](http://media.railscasts.com/resources/textmate_theme.zip) and
