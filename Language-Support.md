@@ -150,3 +150,10 @@ separating embedded logic from HTML. Template statements use **Keyword**;
 filters, blocks, and helpers use **Function**; variables and attributes use
 **Identifier**; and template comments remain muted. The treatment makes the
 language boundary visible without assigning templates a new palette.
+
+## Parser-backed workflow and template fixtures
+
+Railscasts verifies representative help, Git configuration, interactive rebase,
+diff, HCL, ERB, Jinja, and Liquid files with pinned Tree-sitter parsers. The
+runtime syntax mappings remain the visual contract; parser fixtures ensure these
+common file formats load correctly in the supported Neovim versions.
