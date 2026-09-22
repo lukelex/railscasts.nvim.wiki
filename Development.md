@@ -8,3 +8,9 @@ updates, and gallery capture.
 The Wiki owns the user-facing design rationale, palette, configuration, and
 integration guidance. Keep both documentation surfaces current when a change
 affects their subject matter.
+
+## Releases
+
+Before creating a release tag, add concise user-facing notes at
+`docs/releases/vX.Y.Z.md`. The tag-triggered Release workflow validates that
+file and creates the GitHub release when needed.

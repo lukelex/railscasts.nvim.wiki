@@ -3,11 +3,11 @@
 Railscasts uses semantic highlight links so integrations inherit the same visual
 hierarchy as Neovim's core UI.
 
-## Terminal buffers and Kitty
+## Terminal buffers and external terminals
 
 Loading Railscasts assigns Neovim's `terminal_color_0` through
 `terminal_color_15` values. Embedded `:terminal` buffers therefore use the same
-ANSI language as the Kitty profile.
+ANSI language as the Kitty, WezTerm, and Alacritty profiles.
 
 To use Kitty externally, download
 [`extras/kitty.conf`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/kitty.conf)
@@ -16,6 +16,8 @@ and include it from `kitty.conf`:
 ```conf
 include railscasts.conf
 ```
+
+For WezTerm, load [`extras/wezterm.lua`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/wezterm.lua) into `config.colors`. For Alacritty, import [`extras/alacritty.toml`](https://raw.githubusercontent.com/lukelex/railscasts.nvim/main/extras/alacritty.toml) from `alacritty.toml`. Both use the same ANSI mapping as Neovim and Kitty.
 
 ## Lualine
 
