@@ -97,3 +97,16 @@ high-attention compatibility signal rather than ordinary comment text. This is
 a modern semantic extension: classic Railscasts predates Conventional Commits,
 but its existing diagnostic and diff language expresses the same priority
 without adding a new color.
+
+## Man pages and roff
+
+Rendered `:Man` buffers use Neovim's `man` syntax. Page headers use **Title**;
+section headings retain the **Keyword** hierarchy; subheadings, commands, and
+option descriptions use **Function**; references such as `nvim(1)` are
+underlined; and footer metadata is muted as **Comment**.
+
+Roff/groff source extends that language: request names are **PreProc**, escaped
+and special characters are **Special**, quoted strings are **String**, and
+numeric values are **Number**. Invalid roff spacing and syntax use the existing
+error role. These choices clarify document structure without introducing colors
+beyond the Railscasts palette.
