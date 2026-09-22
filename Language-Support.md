@@ -157,3 +157,24 @@ Railscasts verifies representative help, Git configuration, interactive rebase,
 diff, HCL, ERB, Jinja, and Liquid files with pinned Tree-sitter parsers. The
 runtime syntax mappings remain the visual contract; parser fixtures ensure these
 common file formats load correctly in the supported Neovim versions.
+
+## Elixir and Erlang
+
+Elixir module attributes and macros use **PreProc**, separating compile-time
+metadata from ordinary calls. Erlang types use **Type** and functions use
+**Function**. Both languages otherwise retain the standard Railscasts treatment
+for atoms, strings, numbers, comments, and pattern-matching operators.
+
+## GraphQL
+
+GraphQL schema types use **Type**, fields use **Function**, schema keywords use
+**Keyword**, and directives use **PreProc**. Fields are callable schema entry
+points in the same visual role as functions; directives modify schema behavior
+rather than being ordinary identifiers.
+
+## Protocol Buffers
+
+Protocol Buffer message and scalar types use **Type**, fields use **Function**,
+keywords use **Keyword**, and options/annotations use **PreProc**. This keeps a
+schema readable as structure first, with field names easy to scan and generated
+or declarative metadata visibly subordinate.
