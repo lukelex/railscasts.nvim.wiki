@@ -1,0 +1,85 @@
+# Language Support
+
+Railscasts works with every Neovim filetype. The languages below have
+parser-backed fixtures in the project and deliberate Tree-sitter mappings.
+They extend the original TextMate/Vim theme's intent to modern scopes without
+adding colors or redefining the palette.
+
+## Guiding rules
+
+The original theme distinguishes language control flow, callable names, types,
+quoted text, comments, and preprocessing. Modern grammars expose more precise
+roles, so Railscasts maps them back to those existing roles:
+
+- **Function** (`light_orange`) for declarations, calls, and component tags.
+- **Keyword** (`dark_orange`) for control flow, directives, and language words.
+- **Type** (`beige_grey`) for types and type-like declarations.
+- **PreProc** (`dark_orange`) for annotations, decorators, attributes, macros,
+  and other compile-time directives.
+- **Identifier** (`beige_grey`) for fields, properties, and markup attributes.
+- **String** (`light_green`) for literal and expansion-like data.
+
+These are semantic extensions—not assertions that the original grammars had
+these Tree-sitter captures. Where a language has no special mapping below, its
+standard captures inherit Railscasts' generic syntax hierarchy.
+
+## Python
+
+Decorators and attributes use **PreProc**, reflecting their declarative,
+pre-execution role. Types use **Type**. This makes `@dataclass` visible as a
+structural declaration without making it compete with methods or strings.
+
+## JavaScript and TSX
+
+Functions use **Function**, while properties use **Identifier**. JSX/TSX tags
+also use **Function**, treating components as callable UI units; this is the
+only markup-specific choice beyond the original theme's generic HTML treatment.
+
+## Go
+
+Types use **Type** and functions use **Function**. Struct fields remain ordinary
+identifiers, preserving Go's intentionally compact, data-oriented appearance.
+
+## Rust
+
+Types and functions use their normal **Type** and **Function** roles. Attributes,
+macros, and lifetimes use **PreProc**: all three modify or qualify compilation
+rather than functioning as ordinary runtime identifiers.
+
+## SQL
+
+SQL keywords use **Keyword** and built-in function-like constructs use
+**Function**. Tables and columns stay identifiers, so statement structure is
+clear without turning schema names into a separate color family.
+
+## TOML
+
+TOML keys use **Function**. This follows the theme's existing YAML convention:
+keys name a configuration entry and should be easy to scan, while values retain
+their normal literal colors.
+
+## Dockerfile and Makefile
+
+Dockerfile and Makefile directives use **Keyword**; function-like build syntax
+uses **Function**. Docker and Make variable expansions use **String**, because
+they resolve to data injected into commands rather than ordinary source-code
+variables.
+
+## C and C++
+
+Types use **Type** and functions use **Function**. Preprocessor captures retain
+the existing **PreProc** treatment, which closely matches the original
+Railscasts Vim theme's `#include` and macro hierarchy.
+
+## Java and C#
+
+Types and functions inherit the generic object-oriented mappings. Java and C#
+attributes/annotations use **PreProc**, separating declarative metadata from
+classes, members, and executable calls.
+
+## Vue and Svelte
+
+Component and HTML-like tags use **Function**, attributes use **Identifier**,
+and framework-language keywords use **Keyword**. This adapts the original
+HTML-oriented tag distinction for component-driven templates while preserving
+normal script highlighting within their embedded languages.

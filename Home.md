@@ -11,7 +11,7 @@ earthy comments, and expressive syntax accents.
 1. [Install Railscasts](Installation)
 2. [Configure options](Configuration)
 3. [Set up integrations](Integrations)
-4. Learn the [design language](Design-Language) and [palette](Palette)
+4. Review [language support](Language-Support), the [design language](Design-Language), and [palette](Palette)
 5. See [development](Development) guidance for contributors
 
 Railscasts supports Neovim 0.9.5 and later. The original

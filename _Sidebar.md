@@ -2,6 +2,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Integrations](Integrations)
+- [Language Support](Language-Support)
 - [Design Language](Design-Language)
 - [Palette](Palette)
 - [Accessibility](Accessibility)
