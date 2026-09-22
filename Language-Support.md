@@ -178,3 +178,13 @@ Protocol Buffer message and scalar types use **Type**, fields use **Function**,
 keywords use **Keyword**, and options/annotations use **PreProc**. This keeps a
 schema readable as structure first, with field names easy to scan and generated
 or declarative metadata visibly subordinate.
+
+## Kmonad
+
+Railscasts supports the named syntax groups from
+[`kmonad/kmonad-vim`](https://github.com/kmonad/kmonad-vim) for `.kbd` keyboard
+configuration files. Declarations and modifiers use **Keyword**, alias names
+and configuration options use **Function**, alias references use the purple
+**Label** role, device backends use **Type**, and strings, booleans, and comments
+retain their established Railscasts roles. Install `kmonad/kmonad-vim` and load
+Railscasts afterward; no additional theme configuration is needed.
