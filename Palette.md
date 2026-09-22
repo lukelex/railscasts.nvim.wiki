@@ -8,6 +8,7 @@ the stable default palette used by Neovim, Lualine, terminal colors, and Kitty.
 | Token | Hex | Primary role |
 | --- | --- | --- |
 | `background` | `#2B2B2B` | Main editor and terminal surface |
+| `darker_background` | `#1F1F1F` | Opt-in darker editor and terminal surface |
 | `black` | `#000000` | Inverse text and strong active surfaces |
 | `beige_grey` | `#E6E1DC` | Primary readable text |
 | `white` | `#F3F4F5` | Strong text and titles |
@@ -39,6 +40,13 @@ do not disappear between accents.
 
 Muted brown is intentional. Comments should recede without becoming invisible;
 use high contrast when comments or metadata must carry more visual weight.
+
+## Darker background
+
+`darker_background = true` replaces the base `background` token with
+`#1F1F1F` for Neovim UI surfaces and terminal color 0. It does not change any
+syntax, diagnostic, diff, or UI role. It is mutually exclusive with transparent
+mode because transparent mode intentionally leaves those surfaces unset.
 
 ## High-contrast overrides
 
