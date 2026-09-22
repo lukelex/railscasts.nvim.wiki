@@ -22,3 +22,10 @@ Enable `high_contrast` when muted text needs more separation. Diagnostics and
 diffs also use signs, underlines, or distinct groups so color is not their sole
 carrier of meaning. Supported UI integrations inherit the same semantic groups
 in high-contrast, transparent, and dimmed-inactive configurations.
+
+## Darker-background contrast
+
+With `darker_background = true`, Railscasts uses `#1F1F1F`. Primary text reaches
+12.69:1 contrast, strong text 14.97:1, functions 10.64:1, strings 6.54:1,
+booleans 5.62:1, and keywords 4.95:1. Muted comments rise to 3.86:1 and errors
+to 3.92:1. Enable `high_contrast` when muted text needs additional separation.
