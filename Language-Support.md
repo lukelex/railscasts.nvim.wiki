@@ -181,10 +181,8 @@ or declarative metadata visibly subordinate.
 
 ## Kmonad
 
-Railscasts supports the named syntax groups from
-[`kmonad/kmonad-vim`](https://github.com/kmonad/kmonad-vim) for `.kbd` keyboard
-configuration files. Declarations and modifiers use **Keyword**, alias names
+Railscasts natively detects `.kbd` keyboard configuration files and provides
+Kmonad syntax groups. Declarations and modifiers use **Keyword**, alias names
 and configuration options use **Function**, alias references use the purple
 **Label** role, device backends use **Type**, and strings, booleans, and comments
-retain their established Railscasts roles. Install `kmonad/kmonad-vim` and load
-Railscasts afterward; no additional theme configuration is needed.
+retain their established Railscasts roles. No additional syntax plugin or theme configuration is needed.
