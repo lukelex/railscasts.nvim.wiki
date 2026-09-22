@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Integrations](Integrations)
+- [Design Language](Design-Language)
+- [Palette](Palette)
+- [Accessibility](Accessibility)
+- [Contributing](Contributing)
