@@ -83,3 +83,17 @@ Component and HTML-like tags use **Function**, attributes use **Identifier**,
 and framework-language keywords use **Keyword**. This adapts the original
 HTML-oriented tag distinction for component-driven templates while preserving
 normal script highlighting within their embedded languages.
+
+## Git commit messages
+
+Git commit buffers have both Neovim runtime-syntax and Tree-sitter support.
+The subject is a **Title** so it remains the first visual anchor; conventional
+commit types and Git metadata headers use **Keyword**; trailer tokens use the
+purple **Label** role; paths use **String**; and status entries use the existing
+added, changed, and deleted diff roles. Branch names are underlined links.
+
+`BREAKING CHANGE` is intentionally mapped to **DiagnosticError**. It is a
+high-attention compatibility signal rather than ordinary comment text. This is
+a modern semantic extension: classic Railscasts predates Conventional Commits,
+but its existing diagnostic and diff language expresses the same priority
+without adding a new color.
