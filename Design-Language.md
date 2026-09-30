@@ -75,6 +75,10 @@ Language-specific key styling remains intentional: JSON `@label.json` stays
 green, while YAML and existing schema/configuration field overrides retain
 their established function color.
 
+FzfLua's live-search prompt and current-buffer marker use the **Function** role;
+the alternate-buffer marker uses **Comment**. This keeps these interactive
+indicators within the palette while making the current buffer more prominent.
+
 ## Accessibility and fidelity
 
 The default palette favors the historical Railscasts character. The opt-in

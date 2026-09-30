@@ -108,3 +108,7 @@ No Railscasts-specific plugin configuration is needed. Supported groups include:
 Plugin UI should be loaded before applying the colorscheme so Railscasts can set
 the final semantic links. Supported plugins also inherit high-contrast,
 transparent, and dimmed-inactive behavior.
+
+FzfLua live-search prompts and the current-buffer marker use **Function**;
+alternate-buffer markers use **Comment**. This replaces FzfLua's unrelated
+terminal defaults while keeping the current buffer easier to spot.
