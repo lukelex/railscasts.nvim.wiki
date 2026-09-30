@@ -13,15 +13,21 @@ roles, so Railscasts maps them back to those existing roles:
 
 - **Function** (`light_orange`) for declarations, calls, and component tags.
 - **Keyword** (`dark_orange`) for control flow, directives, and language words.
-- **Type** (`beige_grey`) for types and type-like declarations.
+- **Type** (`red`) for types and type-like declarations.
 - **PreProc** (`dark_orange`) for annotations, decorators, attributes, macros,
   and other compile-time directives.
-- **Identifier** (`beige_grey`) for fields, properties, and markup attributes.
+- **Label** (`purple`, soft lavender) for properties, object keys, and member fields.
+- **Identifier** (`red`) for namespaces and markup attributes.
 - **String** (`light_green`) for literal and expansion-like data.
 
 These are semantic extensions—not assertions that the original grammars had
 these Tree-sitter captures. Where a language has no special mapping below, its
 standard captures inherit Railscasts' generic syntax hierarchy.
+
+Tree-sitter `@property`, `@variable.member`, and legacy `@field` share the
+lavender member role, as does LSP `@lsp.type.property`. Existing language-specific
+key overrides are preserved. See [Properties and object keys](Design-Language#properties-and-object-keys)
+for the design rationale.
 
 ## Python
 
@@ -29,16 +35,18 @@ Decorators and attributes use **PreProc**, reflecting their declarative,
 pre-execution role. Types use **Type**. This makes `@dataclass` visible as a
 structural declaration without making it compete with methods or strings.
 
-## JavaScript and TSX
+## JavaScript, TypeScript, and TSX
 
-Functions use **Function**, while properties use **Identifier**. JSX/TSX tags
+Functions use **Function**, while properties and interface keys use the lavender
+**Label** role, distinct from red types/constants. LSP property tokens follow
+the same mapping instead of overriding keys with red. JSX/TSX tags
 also use **Function**, treating components as callable UI units; this is the
 only markup-specific choice beyond the original theme's generic HTML treatment.
 
 ## Go
 
-Types use **Type** and functions use **Function**. Struct fields remain ordinary
-identifiers, preserving Go's intentionally compact, data-oriented appearance.
+Types use **Type** and functions use **Function**. Struct fields use the lavender
+member role, making them distinct from named types and constants.
 
 ## Rust
 

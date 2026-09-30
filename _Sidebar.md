@@ -5,6 +5,7 @@
 - [Integrations](Integrations)
 - [Language Support](Language-Support)
 - [Design Language](Design-Language)
+  - [Properties and object keys](Design-Language#properties-and-object-keys)
 - [Palette](Palette)
 - [Accessibility](Accessibility)
 - [Contributing](Contributing)

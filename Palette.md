@@ -15,7 +15,7 @@ the stable default palette used by Neovim, Lualine, terminal colors, and Kitty.
 | `grey` | `#333435` | Current-line and secondary surface |
 | `light_grey` | `#7C6F64` | Quiet separators and metadata surface |
 | `dark_grey` | `#5F5F87` | Bright terminal black and muted accent |
-| `red` | `#DA4939` | Errors, deletions, constants, command mode |
+| `red` | `#DA4939` | Types, constants, errors, deletions, command mode |
 | `light_green` | `#87AF5F` | Strings, success, selection, additions |
 | `dark_green` | `#005F00` | Active tab/winbar surface |
 | `light_orange` | `#FFC66D` | Functions and methods |
@@ -23,7 +23,7 @@ the stable default palette used by Neovim, Lualine, terminal colors, and Kitty.
 | `yellow` | `#EBE774` | Search and replace mode |
 | `blue` | `#6E9CBE` | Booleans and information |
 | `cyan` | `#6D9CBE` | Changes, symbols, visual mode |
-| `purple` | `#D0D0FF` | Labels and member-like identifiers |
+| `purple` | `#D0D0FF` | Labels, properties, object keys, and member fields |
 | `light_brown` | `#92764C` | Comments and muted metadata |
 | `dark_brown` | `#AF5F00` | Indentation scope |
 | `moss` | `#A5C261` | Numeric literals |
@@ -34,7 +34,8 @@ the stable default palette used by Neovim, Lualine, terminal colors, and Kitty.
 The palette distinguishes code by role, not just by hue. Orange separates
 executable names from language control flow; green makes quoted text easy to
 scan; moss makes numeric values visible without competing with strings; cyan
-marks change and symbol state; and red is reserved for error or destructive
+marks change and symbol state; lavender separates properties and object keys
+from red types and constants; and red also signals errors or destructive
 state. Cream remains the reading baseline so punctuation and unclassified text
 do not disappear between accents.
 

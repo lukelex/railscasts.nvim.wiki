@@ -29,7 +29,8 @@ reserved for selections and active mode segments.
 | Strings | Literal text and paths | light green |
 | Numbers | Numeric literals | moss green |
 | Booleans | Boolean and built-in constants | blue |
-| Members and labels | Symbols and labels | purple |
+| Properties, members, and labels | Object keys, fields, symbols, and labels | soft lavender (`purple`) |
+| Types and constants | Named types and constant identifiers | red |
 | Added/changed/deleted | Git and diff state | green / cyan / red |
 | Diagnostics | Error/warning/info/hint | red / orange / blue / cream |
 
@@ -61,6 +62,18 @@ semantic tokens link back to that base: for example, `@function` and
 `@lsp.type.function` use the Function role, while `@string` and
 `@lsp.type.string` use the String role. This avoids language-server and parser
 output drifting away from ordinary syntax highlighting.
+
+### Properties and object keys
+
+Tree-sitter `@property`, `@variable.member`, and legacy `@field` captures use
+the existing lavender `purple` token (`#D0D0FF`). LSP `@lsp.type.property`
+follows the same role, including TypeScript interface keys. This keeps keys
+visually separate from red types and constants, orange keywords/functions,
+and green string values without adding a palette color.
+
+Language-specific key styling remains intentional: JSON `@label.json` stays
+green, while YAML and existing schema/configuration field overrides retain
+their established function color.
 
 ## Accessibility and fidelity
 
