@@ -50,6 +50,12 @@ segments invert the relationship with an accent foreground on black.
 | Visual | cyan | selection and transformation |
 | Replace | yellow | high-attention overwrite state |
 | Command | red | explicit command state |
+| Inactive | warm gray (`light_grey`) | distinct from active mode accents |
+
+Inactive Lualine statuslines and winbars keep their segment backgrounds: black
+text on `light_grey` for primary segments, and `beige_grey` text on `grey` for
+secondary segments. Primary text is not bold, preserving structure while making
+the focused window easier to identify.
 
 Search is yellow on the base background. Completion and selected list items use
 light green on black. These are intentional high-attention states, not general

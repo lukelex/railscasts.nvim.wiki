@@ -27,7 +27,9 @@ relative-luminance formula.
   maroon shades.
 - Delimiters use primary text rather than the low-contrast separator gray.
 - Tabline and Lualine secondary surfaces use `grey` with `beige_grey` text.
-- Inactive Lualine text uses `beige_grey`, not black on charcoal.
+- Inactive Lualine primary segments use black text on warm `light_grey`;
+  secondary segments use `beige_grey` on `grey`, and the fill uses `beige_grey`
+  on the base background.
 - Properties and object keys use lavender instead of red to distinguish them
   from types and constants; Tree-sitter and LSP share the same property role.
 
